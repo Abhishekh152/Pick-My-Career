@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+   
+    <style>
+        /* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d7a3f2;
+    line-height: 1.6;
+}
+
+/* Main Heading Styling */
+header {
+    background-color: #f4f4f4
+    color  white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.main-heading {
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Container for subheading and subparts */
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Subheading section */
+.subheading {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.subpart button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #eb60f0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.subheading h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.subheading p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Subparts Layout: Side by Side */
+.subparts {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-direction: row;
+    flex-flow: row;
+    margin-bottom: 20px;
+  
+}
+
+/* Individual subpart styling */
+.subpart {
+    background-color: #fff;
+    padding: 20px;
+    width: 100%; /* This allows 3 subparts side by side */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    row-gap: 20px;
+    column-gap: 20px;
+}
+
+.subpart h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subpart p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Responsive design for small screens */
+@media (max-width: 768px) {
+    .subparts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .subpart {
+        width: 80%; /* Make subparts stack on smaller screens */
+        margin-bottom: 20px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="main-heading">Science</h1>
+    </header>
+
+    <div class="container">
+        <section class="subheading">
+            <h2>In Science field contains following subjects </h2>
+            <p>In the science stream, you will study Science subjects, that is, Physics (P), Chemistry (C), Biology (B), Computer Science (C), Electronics (E), Mathematics (M) and Statistics (S). The subject combinations that are typically offered by colleges are -
+                PCMB
+PCMC
+PCMS
+PCME
+            </p>
+        </section>
+
+        <div class="subparts">
+            <section class="subpart">
+                <h3>Physics</h3>
+                <p>Physics is the branch of science that explores the fundamental principles governing the behaviour of matter and energy in the universe.</p>
+                <button><a href="https://youtu.be/-FgkFPzim-E?si=U-tBTOEsHURJLsy6">View Video </a></button>
+               
+            </section>
+
+            <section class="subpart">
+                <h3>Chemistry</h3> 
+                <p>Chemistry is the study of matter, its properties, composition, and the changes it undergoes during chemical reactions..</p>
+               
+                <button><a href="https://youtu.be/HTfNJCXRsdw?si=aQveMSprdrgzQz_k">View Video </a></button>
+            </section>
+
+            <section class="subpart">
+                <h3>Biology</h3>
+                <p>Biology is the study of living organisms, their structure, function, and interactions with their environment</p>
+            
+            <button><a href="https://youtu.be/VfT9OW_Ckaw?si=ctAn9FOQZDQLuaZX">View Video </a></button>
+        </section>
+            </div>
+            <div class="subparts">
+                <section class="subpart">
+                    <h3>Computer Science</h3>
+                    <p>Students learn programming languages, algorithms, and problem-solving techniques.</p>
+                    <button><a href="https://youtu.be/eWW5PXj0nRw?si=nclx3IGypsiq0XIH">View Video </a></button>
+                </section>
+                <section class="subpart">
+                    <h3>Mathematics</h3>
+                    <p>Mathematics plays a significant role in science education helping students to advanced mathematics. </p>
+                 <button><a href="https://youtu.be/xZK6Phf5iQQ?si=Fw8LO4DjjwCfBx-C">View Video </a></button>
+                </section>
+            
+    </div>
+     <header>
+        <h1 class="main-heading">Commerce</h1>
+    </header>
+
+    <div class="container">
+        <section class="subheading">
+            <h2>In Commerce field contains following subjects </h2>
+            <p>In the Commerce stream, you will study Commerce subjects Accounts, Business Studies, Mathematics,  Economics, Computer Science and Statistics <br>The subject combinations that are typically offered by colleges are -<br>
+                ABMS: Accounts, Business Studies, Mathematics, and Statistics.<br>
+ABES: Accounts, Business Studies, Economics, Mathematics, and Statistics.<br>
+ABEM: Accounts, Business Studies, Economics, and Mathematics.<br>
+ABEC: Accounts, Business Studies, Economics, and Computer Science.
+            </p>
+        </section>
+
+        <div class="subparts">
+            <section class="subpart">
+                <h3>Accountancy</h3>
+                <p>The accounting stream imparts you the knowledge of basic accounting principles, preparing and deciphering the companies financial statements, and measuring the profitability of the organizations.</p>
+                <button><a href="https://youtu.be/YwCfQZ_6Ylk?si=mneMXYQpOhv2APdN">View Video </a></button>
+            </section>
+
+            <section class="subpart">
+                <h3>Business Studies</h3>
+                <p>Business studies involve the study of business, commerce, and trade in the economy. You will learn about how companies are formed and evolved in the economy. You will also learn about the business environment and the factors that affect the business environment. This subject helps you to understand the world of business..</p>
+                <button><a href="https://youtu.be/3kk7rgrr2ls?si=tGoqdgM99vTTjSJf">View Video </a></button>
+            </section>
+
+            <section class="subpart">
+                <h3>Economics</h3>
+                <p> Economic subject information refers to details related to the study and analysis of economic systems, behaviors, and phenomena. It covers topics such as production, consumption, market structures, economic policies, and the distribution of resources, which are essential for understanding how economies function and interact on both micro and macro levels.</p>
+                <button><a href="https://youtu.be/SCRL-5pRC0g?si=-5zFfDWTQciRcZIx">View Video </a></button>
+            </section>
+            </div>
+            <div class="subparts">
+                <section class="subpart">
+                    <h3>Mathematics</h3>
+                    <p>Mathematics plays a significant role in science education helping students to advanced mathematics. </p>
+                    <button><a href="https://youtu.be/xZK6Phf5iQQ?si=Fw8LO4DjjwCfBx-C">View Video </a></button>
+                </section>
+                <section class="subpart">
+                    <h3>Computer Science</h3>
+                    <p>Students learn programming languages, algorithms, and problem-solving techniques.</p>
+                    <button><a href="https://youtu.be/eWW5PXj0nRw?si=nclx3IGypsiq0XIH">View Video </a></button>
+                </section>
+    <section class="subpart">
+        <h3>Statistics</h3> 
+        
+        <p>The study of numbers, which is also known as Statistics, represents facts on the basis of a mass of figures. These statistics help in a comparison of facts..</p>
+        <button><a href="https://youtu.be/7iCY8cSv3UU?si=mRq8EV8leOMIq9De">View Video </a></button>
+    </section>
+        </div>
+    
+    
+    <header>
+        <h1 class="main-heading">Arts</h1>
+    </header>
+
+    <div class="container">
+        <section class="subheading">
+            <h2>In Arts field contains following subjects </h2>
+            <p>History ,Geography ,Political Science,  English,Psychology,
+                Sociology</p>
+        </section>
+
+        <div class="subparts">
+            <section class="subpart">
+                <h3>History </h3>
+                <p>History subject is one of the traditional subjects of the arts stream. It teaches the evolution of human civilisation from the mediaeval period to the recent times. The history covers several major historical events that lay the foundation today.</p>
+                <button><a href="https://youtu.be/Wl_KxAPMT3Q?si=CtnwdpAm5DhTvTiG">View Video </a></button>
+            </section>
+
+            <section class="subpart">
+                <h3>Geography</h3>
+                <p>The geography subject is concerned with the relationships between people and their environment, the physical properties of the earth, etc.</p>
+                <button><a href="https://youtu.be/XSXq8CRKAtQ?si=tKpn2E6ma8u8M0I7">View Video </a></button>
+            </section>
+
+            <section class="subpart">
+                <h3>Political science</h3>
+                <p>It is one of the fundamental arts stream subjects which deals with the systems of government and scientific analysis of several political activities by studying their behaviour.</p>
+                <button><a href="https://www.youtube.com/live/aEgTiCYOOEQ?si=bo3w-9hePzdKuzQJ">View Video </a></button>
+            </section>
+            </div>
+            <div class="subparts">
+                <section class="subpart">
+                    <h3>Psychology</h3>
+                    <p>It is a multidisciplinary field that studies the scientific study of the human mind and behaviour, including human development, social behaviour, cognitive processes, clinical, health, sports, and intellectual ability. </p>
+                    <button><a href="https://youtu.be/WHVo1_0a3Ns?si=WosyUncLhcq63P4w">View Video </a></button>
+                </section>
+                <section class="subpart">
+                    <h3>sociology</h3>
+                    <p>Sociology is the branch of Social Science which studies the evolution of human society, social relationships, interaction, and cultures worldwide.</p>
+                    <button><a href="https://youtu.be/Ic6kX7lMRp0?si=3-3bIlKrCLaYHyhn">View Video </a></button>
+                </section>
+    <section class="subpart">
+        <h3>English</h3>
+        <p>English is one of the compulsory subjects in all the streams. It has a well-organised curriculum that covers many different parts of the subject. In addition to putting a lot of emphasis on improving writing and speaking skills.</p>
+        <button><a href="https://youtu.be/92jJulbQRJg?si=L4Q0M3UcZAI4ga7e">View Video </a></button>
+</section>
+</div>
+    
+</body>
+</html>
